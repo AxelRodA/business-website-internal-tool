@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/app.db
+backend/*.db
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.tsbuildinfo
