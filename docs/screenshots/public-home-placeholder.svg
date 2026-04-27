@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#F4F7F6"/>
+  <rect x="72" y="56" width="1456" height="92" rx="14" fill="#101820"/>
+  <rect x="112" y="86" width="46" height="46" rx="10" fill="#B86E35"/>
+  <rect x="178" y="93" width="178" height="12" rx="6" fill="#E5E7EB"/>
+  <rect x="178" y="113" width="122" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="1070" y="94" width="78" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="1170" y="94" width="78" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="1270" y="94" width="78" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="1370" y="82" width="108" height="36" rx="10" fill="#FFFFFF"/>
+  <rect x="72" y="176" width="1456" height="650" rx="24" fill="#101820"/>
+  <rect x="130" y="238" width="290" height="34" rx="17" fill="#1F2937"/>
+  <rect x="130" y="308" width="640" height="72" rx="12" fill="#FFFFFF"/>
+  <rect x="130" y="400" width="580" height="20" rx="10" fill="#94A3B8"/>
+  <rect x="130" y="434" width="520" height="20" rx="10" fill="#94A3B8"/>
+  <rect x="130" y="500" width="220" height="54" rx="12" fill="#B86E35"/>
+  <rect x="370" y="500" width="250" height="54" rx="12" fill="#24313D"/>
+  <rect x="934" y="220" width="482" height="410" rx="18" fill="#1A2530"/>
+  <rect x="970" y="254" width="200" height="14" rx="7" fill="#94A3B8"/>
+  <rect x="970" y="286" width="182" height="24" rx="10" fill="#FFFFFF"/>
+  <rect x="1312" y="254" width="52" height="52" rx="12" fill="#B86E35"/>
+  <rect x="970" y="346" width="410" height="76" rx="14" fill="#FFFFFF"/>
+  <rect x="970" y="440" width="410" height="76" rx="14" fill="#FFFFFF"/>
+  <rect x="970" y="534" width="410" height="76" rx="14" fill="#FFFFFF"/>
+  <rect x="130" y="692" width="308" height="72" rx="16" fill="#FFFFFF"/>
+  <rect x="460" y="692" width="308" height="72" rx="16" fill="#FFFFFF"/>
+  <rect x="790" y="692" width="308" height="72" rx="16" fill="#FFFFFF"/>
+  <rect x="1120" y="692" width="308" height="72" rx="16" fill="#FFFFFF"/>
+  <text x="130" y="862" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="22">Placeholder preview for README. Replace with a real homepage screenshot.</text>
+</svg>
